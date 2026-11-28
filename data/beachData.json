@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-11-23T00:00:00",
+  "lastUpdate": "2026-11-26T00:00:00",
   "source": "INEA - Instituto Estadual do Ambiente",
   "bulletin": "Boletim de Balneabilidade das Praias",
   "beaches": [
@@ -10,7 +10,7 @@
       "status": "improper",
       "city": "Niterói",
       "zone": "Niterói",
-      "lastUpdate": "2026-11-23T00:00:00",
+      "lastUpdate": "2026-11-26T00:00:00",
       "monitoringPoints": [
         {
           "code": "AD000",
@@ -29,7 +29,7 @@
       "status": "proper",
       "city": "Rio de Janeiro",
       "zone": "Zona Sul",
-      "lastUpdate": "2026-11-23T00:00:00",
+      "lastUpdate": "2026-11-26T00:00:00",
       "monitoringPoints": [
         {
           "code": "AR00",
@@ -48,7 +48,7 @@
       "status": "attention",
       "city": "Rio de Janeiro",
       "zone": "Zona Oeste",
-      "lastUpdate": "2026-11-23T00:00:00",
+      "lastUpdate": "2026-11-26T00:00:00",
       "monitoringPoints": [
         {
           "code": "BD05",
@@ -77,7 +77,7 @@
       "status": "improper",
       "city": "Rio de Janeiro",
       "zone": "Zona Oeste",
-      "lastUpdate": "2026-11-23T00:00:00",
+      "lastUpdate": "2026-11-26T00:00:00",
       "monitoringPoints": [
         {
           "code": "BD10",
@@ -96,7 +96,7 @@
       "status": "improper",
       "city": "Rio de Janeiro",
       "zone": "Zona Oeste",
-      "lastUpdate": "2026-11-23T00:00:00",
+      "lastUpdate": "2026-11-26T00:00:00",
       "monitoringPoints": [
         {
           "code": "BG00",
@@ -115,7 +115,7 @@
       "status": "improper",
       "city": "Niterói",
       "zone": "Niterói",
-      "lastUpdate": "2026-11-23T00:00:00",
+      "lastUpdate": "2026-11-26T00:00:00",
       "monitoringPoints": [
         {
           "code": "BV001",
@@ -134,7 +134,7 @@
       "status": "improper",
       "city": "Rio de Janeiro",
       "zone": "Zona Sul",
-      "lastUpdate": "2026-11-23T00:00:00",
+      "lastUpdate": "2026-11-26T00:00:00",
       "monitoringPoints": [
         {
           "code": "BT00",
@@ -158,7 +158,7 @@
       "status": "proper",
       "city": "Niterói",
       "zone": "Niterói",
-      "lastUpdate": "2026-11-23T00:00:00",
+      "lastUpdate": "2026-11-26T00:00:00",
       "monitoringPoints": [
         {
           "code": "CM000",
@@ -182,7 +182,7 @@
       "status": "improper",
       "city": "Niterói",
       "zone": "Niterói",
-      "lastUpdate": "2026-11-23T00:00:00",
+      "lastUpdate": "2026-11-26T00:00:00",
       "monitoringPoints": [
         {
           "code": "CH002",
@@ -208,10 +208,10 @@
       "name": "Copacabana",
       "lat": -22.9702,
       "lng": -43.1815,
-      "status": "attention",
+      "status": "improper",
       "city": "Rio de Janeiro",
       "zone": "Zona Sul",
-      "lastUpdate": "2026-11-23T00:00:00",
+      "lastUpdate": "2026-11-26T00:00:00",
       "monitoringPoints": [
         {
           "code": "CP100",
@@ -231,30 +231,30 @@
         {
           "code": "CP08",
           "location": "Em frente à Rua República do Peru",
-          "status": "proper"
+          "status": "improper"
         }
       ],
-      "properCount": 1,
-      "improperCount": 3,
+      "properCount": 0,
+      "improperCount": 4,
       "id": 10
     },
     {
       "name": "Diabo",
       "lat": -22.9895,
       "lng": -43.1906,
-      "status": "proper",
+      "status": "improper",
       "city": "Rio de Janeiro",
       "zone": "Zona Sul",
-      "lastUpdate": "2026-11-23T00:00:00",
+      "lastUpdate": "2026-11-26T00:00:00",
       "monitoringPoints": [
         {
           "code": "PD00",
           "location": "Centro da praia",
-          "status": "proper"
+          "status": "improper"
         }
       ],
-      "properCount": 1,
-      "improperCount": 0,
+      "properCount": 0,
+      "improperCount": 1,
       "id": 11
     },
     {
@@ -264,7 +264,7 @@
       "status": "improper",
       "city": "Niterói",
       "zone": "Niterói",
-      "lastUpdate": "2026-11-23T00:00:00",
+      "lastUpdate": "2026-11-26T00:00:00",
       "monitoringPoints": [
         {
           "code": "EA000",
@@ -283,7 +283,7 @@
       "status": "improper",
       "city": "Rio de Janeiro",
       "zone": "Zona Sul",
-      "lastUpdate": "2026-11-23T00:00:00",
+      "lastUpdate": "2026-11-26T00:00:00",
       "monitoringPoints": [
         {
           "code": "FL000",
@@ -307,7 +307,7 @@
       "status": "improper",
       "city": "Niterói",
       "zone": "Niterói",
-      "lastUpdate": "2026-11-23T00:00:00",
+      "lastUpdate": "2026-11-26T00:00:00",
       "monitoringPoints": [
         {
           "code": "FC001",
@@ -331,7 +331,7 @@
       "status": "improper",
       "city": "Rio de Janeiro",
       "zone": "Zona Sul",
-      "lastUpdate": "2026-11-23T00:00:00",
+      "lastUpdate": "2026-11-26T00:00:00",
       "monitoringPoints": [
         {
           "code": "FL008",
@@ -350,7 +350,7 @@
       "status": "improper",
       "city": "Niterói",
       "zone": "Niterói",
-      "lastUpdate": "2026-11-23T00:00:00",
+      "lastUpdate": "2026-11-26T00:00:00",
       "monitoringPoints": [
         {
           "code": "GR000",
@@ -366,15 +366,15 @@
       "name": "Grumari",
       "lat": -23.0492,
       "lng": -43.5267,
-      "status": "proper",
+      "status": "attention",
       "city": "Rio de Janeiro",
       "zone": "Zona Oeste",
-      "lastUpdate": "2026-11-23T00:00:00",
+      "lastUpdate": "2026-11-26T00:00:00",
       "monitoringPoints": [
         {
           "code": "GM00",
           "location": "Canto direito da praia",
-          "status": "proper"
+          "status": "improper"
         },
         {
           "code": "GM01",
@@ -382,8 +382,8 @@
           "status": "proper"
         }
       ],
-      "properCount": 2,
-      "improperCount": 0,
+      "properCount": 1,
+      "improperCount": 1,
       "id": 17
     },
     {
@@ -393,7 +393,7 @@
       "status": "improper",
       "city": "Niterói",
       "zone": "Niterói",
-      "lastUpdate": "2026-11-23T00:00:00",
+      "lastUpdate": "2026-11-26T00:00:00",
       "monitoringPoints": [
         {
           "code": "IC003",
@@ -427,7 +427,7 @@
       "status": "improper",
       "city": "Rio de Janeiro",
       "zone": "Zona Sul",
-      "lastUpdate": "2026-11-23T00:00:00",
+      "lastUpdate": "2026-11-26T00:00:00",
       "monitoringPoints": [
         {
           "code": "IP03",
@@ -453,10 +453,10 @@
       "name": "Itacoatiara",
       "lat": -22.974529,
       "lng": -43.033627,
-      "status": "attention",
+      "status": "improper",
       "city": "Niterói",
       "zone": "Niterói",
-      "lastUpdate": "2026-11-23T00:00:00",
+      "lastUpdate": "2026-11-26T00:00:00",
       "monitoringPoints": [
         {
           "code": "IA001",
@@ -466,21 +466,21 @@
         {
           "code": "IA000",
           "location": "Em frente à Rua das Papoulas",
-          "status": "proper"
+          "status": "improper"
         }
       ],
-      "properCount": 1,
-      "improperCount": 1,
+      "properCount": 0,
+      "improperCount": 2,
       "id": 20
     },
     {
       "name": "Itaipu",
       "lat": -22.970565,
       "lng": -43.045964,
-      "status": "attention",
+      "status": "improper",
       "city": "Niterói",
       "zone": "Niterói",
-      "lastUpdate": "2026-11-23T00:00:00",
+      "lastUpdate": "2026-11-26T00:00:00",
       "monitoringPoints": [
         {
           "code": "II000",
@@ -490,11 +490,11 @@
         {
           "code": "II001",
           "location": "Em frente à Praia de Itaipú n° 21",
-          "status": "proper"
+          "status": "improper"
         }
       ],
-      "properCount": 1,
-      "improperCount": 1,
+      "properCount": 0,
+      "improperCount": 2,
       "id": 21
     },
     {
@@ -523,7 +523,7 @@
       "status": "improper",
       "city": "Niterói",
       "zone": "Niterói",
-      "lastUpdate": "2026-11-23T00:00:00",
+      "lastUpdate": "2026-11-26T00:00:00",
       "monitoringPoints": [
         {
           "code": "JR000",
@@ -547,7 +547,7 @@
       "status": "improper",
       "city": "Rio de Janeiro",
       "zone": "Zona Sul",
-      "lastUpdate": "2026-11-23T00:00:00",
+      "lastUpdate": "2026-11-26T00:00:00",
       "monitoringPoints": [
         {
           "code": "LB00",
@@ -576,7 +576,7 @@
       "status": "proper",
       "city": "Rio de Janeiro",
       "zone": "Zona Sul",
-      "lastUpdate": "2026-11-23T00:00:00",
+      "lastUpdate": "2026-11-26T00:00:00",
       "monitoringPoints": [
         {
           "code": "LM02",
@@ -592,63 +592,63 @@
       "name": "Pepino",
       "lat": -22.9999,
       "lng": -43.275,
-      "status": "proper",
+      "status": "improper",
       "city": "Rio de Janeiro",
       "zone": "Zona Sul",
-      "lastUpdate": "2026-11-23T00:00:00",
+      "lastUpdate": "2026-11-26T00:00:00",
       "monitoringPoints": [
         {
           "code": "PP10",
           "location": "Em frente à Avenida Princesa Diana de Galles",
-          "status": "proper"
+          "status": "improper"
         }
       ],
-      "properCount": 1,
-      "improperCount": 0,
+      "properCount": 0,
+      "improperCount": 1,
       "id": 26
     },
     {
       "name": "Piratininga",
       "lat": -22.958068,
       "lng": -43.069923,
-      "status": "proper",
+      "status": "improper",
       "city": "Niterói",
       "zone": "Niterói",
-      "lastUpdate": "2026-11-23T00:00:00",
+      "lastUpdate": "2026-11-26T00:00:00",
       "monitoringPoints": [
         {
           "code": "PR000",
           "location": "Em frente à Avenida Doutor Acúrcio Torres",
-          "status": "proper"
+          "status": "improper"
         },
         {
           "code": "PR001",
           "location": "Em frente à Rua General Rubens Rosado Teixeira",
-          "status": "proper"
+          "status": "improper"
         },
         {
           "code": "PR002",
           "location": "Em frente à Rua Orestes Barbosa",
-          "status": "proper"
+          "status": "improper"
         },
         {
           "code": "PR003",
           "location": "Em frente à Rua João Gomes da Silva",
-          "status": "proper"
+          "status": "improper"
         }
       ],
-      "properCount": 4,
-      "improperCount": 0,
+      "properCount": 0,
+      "improperCount": 4,
       "id": 27
     },
     {
       "name": "Pontal de Sernambetiba",
       "lat": -23.031492,
       "lng": -43.477221,
-      "status": "attention",
+      "status": "improper",
       "city": "Rio de Janeiro",
       "zone": "Zona Oeste",
-      "lastUpdate": "2026-11-23T00:00:00",
+      "lastUpdate": "2026-11-26T00:00:00",
       "monitoringPoints": [
         {
           "code": "PS01",
@@ -658,30 +658,30 @@
         {
           "code": "PS00",
           "location": "Em frente ao nº 6.287 da Estrada do Pontal",
-          "status": "proper"
+          "status": "improper"
         }
       ],
-      "properCount": 1,
-      "improperCount": 1,
+      "properCount": 0,
+      "improperCount": 2,
       "id": 28
     },
     {
       "name": "Prainha",
       "lat": -23.0409,
       "lng": -43.5057,
-      "status": "improper",
+      "status": "proper",
       "city": "Rio de Janeiro",
       "zone": "Zona Oeste",
-      "lastUpdate": "2026-11-23T00:00:00",
+      "lastUpdate": "2026-11-26T00:00:00",
       "monitoringPoints": [
         {
           "code": "PN00",
           "location": "Centro da praia",
-          "status": "improper"
+          "status": "proper"
         }
       ],
-      "properCount": 0,
-      "improperCount": 1,
+      "properCount": 1,
+      "improperCount": 0,
       "id": 29
     },
     {
@@ -691,7 +691,7 @@
       "status": "proper",
       "city": "Rio de Janeiro",
       "zone": "Zona Oeste",
-      "lastUpdate": "2026-11-23T00:00:00",
+      "lastUpdate": "2026-11-26T00:00:00",
       "monitoringPoints": [
         {
           "code": "BD00",
@@ -715,7 +715,7 @@
       "status": "proper",
       "city": "Rio de Janeiro",
       "zone": "Zona Oeste",
-      "lastUpdate": "2026-11-23T00:00:00",
+      "lastUpdate": "2026-11-26T00:00:00",
       "monitoringPoints": [
         {
           "code": "BD03",
@@ -736,19 +736,19 @@
       "name": "Sossego",
       "lat": -22.9635,
       "lng": -43.0405,
-      "status": "proper",
+      "status": "improper",
       "city": "Niterói",
       "zone": "Niterói",
-      "lastUpdate": "2026-11-23T00:00:00",
+      "lastUpdate": "2026-11-26T00:00:00",
       "monitoringPoints": [
         {
           "code": "SG000",
           "location": "Centro da praia",
-          "status": "proper"
+          "status": "improper"
         }
       ],
-      "properCount": 1,
-      "improperCount": 0,
+      "properCount": 0,
+      "improperCount": 1,
       "id": 32
     },
     {
@@ -758,7 +758,7 @@
       "status": "improper",
       "city": "Rio de Janeiro",
       "zone": "Zona Sul",
-      "lastUpdate": "2026-11-23T00:00:00",
+      "lastUpdate": "2026-11-26T00:00:00",
       "monitoringPoints": [
         {
           "code": "GV01",
@@ -782,7 +782,7 @@
       "status": "improper",
       "city": "Niterói",
       "zone": "Niterói",
-      "lastUpdate": "2026-11-23T00:00:00",
+      "lastUpdate": "2026-11-26T00:00:00",
       "monitoringPoints": [
         {
           "code": "SF000",
@@ -811,7 +811,7 @@
       "status": "improper",
       "city": "Rio de Janeiro",
       "zone": "Zona Sul",
-      "lastUpdate": "2026-11-23T00:00:00",
+      "lastUpdate": "2026-11-26T00:00:00",
       "monitoringPoints": [
         {
           "code": "UR00",
@@ -830,7 +830,7 @@
       "status": "proper",
       "city": "Rio de Janeiro",
       "zone": "Zona Sul",
-      "lastUpdate": "2026-11-23T00:00:00",
+      "lastUpdate": "2026-11-26T00:00:00",
       "monitoringPoints": [
         {
           "code": "VR00",
@@ -849,7 +849,7 @@
       "status": "improper",
       "city": "Rio de Janeiro",
       "zone": "Zona Sul",
-      "lastUpdate": "2026-11-23T00:00:00",
+      "lastUpdate": "2026-11-26T00:00:00",
       "monitoringPoints": [
         {
           "code": "VD00",
